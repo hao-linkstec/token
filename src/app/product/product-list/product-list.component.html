@@ -1,0 +1,20 @@
+<!-- src/app/product-list/product-list.component.html -->
+<h3>商品一覧</h3>
+<table border="1">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>名前</th>
+      <th>価格</th>
+      <th>操作</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let product of products">
+      <td>{{ product.id }}</td>
+      <td>{{ product.name }}</td>
+      <td>{{ product.price | currency }}</td>
+      <td><button (click)="deleteProduct(product.id)">削除</button></td>
+    </tr>
+  </tbody>
+</table>

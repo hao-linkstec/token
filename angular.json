@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "product-management-app": {
+    "token": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "product-management-app:build:production"
+              "buildTarget": "token:build:production"
             },
             "development": {
-              "buildTarget": "product-management-app:build:development"
+              "buildTarget": "token:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -88,5 +88,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "51151e94-f329-4277-98dd-768eff60d81e"
   }
 }
